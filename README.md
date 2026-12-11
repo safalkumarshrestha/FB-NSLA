@@ -82,12 +82,3 @@ python3 code/run_q1_significance_and_soul.py
 python3 code/run_q1_reviewer_fixes.py
 ```
 
-### 4. Compile the Manuscript
-
-```bash
-cd paper
-lualatex fb_nsla_paper.tex
-lualatex fb_nsla_paper.tex
-```
-
-For IEEE journal submission, swap `\documentclass[10pt,twocolumn]{article}` in `paper/fb_nsla_paper.tex` to `\documentclass[journal]{IEEEtran}`.
